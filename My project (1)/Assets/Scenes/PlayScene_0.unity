@@ -151,6 +151,7 @@ RectTransform:
   m_Children:
   - {fileID: 889442595}
   - {fileID: 356977161}
+  - {fileID: 794036990}
   m_Father: {fileID: 1409942109}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -18648,7 +18649,7 @@ Transform:
   m_GameObject: {fileID: 348108222}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.5, y: 5.5, z: 0}
+  m_LocalPosition: {x: 0.5, y: 7.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -22329,6 +22330,7 @@ MonoBehaviour:
   - speaker: "\uAD11\uBD80"
     text: "\uADF8\uB7F0\uAC00. \uB9C8\uC74C\uC774 \uBC14\uB00C\uBA74 \uB2E4\uC2DC
       \uC624\uAC8C."
+    portrait: {fileID: -3767911791555838559, guid: 885ee7db8b2502242bc28ebb93e3e03c, type: 3}
   choice1: 
   choice2: 
   onChoice1:
@@ -22901,6 +22903,81 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1371899189}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &794036987
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 794036990}
+  - component: {fileID: 794036989}
+  - component: {fileID: 794036988}
+  m_Layer: 5
+  m_Name: Portrait
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!114 &794036988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794036987}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -3767911791555838559, guid: 885ee7db8b2502242bc28ebb93e3e03c, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &794036989
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794036987}
+  m_CullTransparentMesh: 1
+--- !u!224 &794036990
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794036987}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1521505}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 91.600006, y: 295.5}
+  m_SizeDelta: {x: 300, y: 300}
+  m_Pivot: {x: 0, y: 1}
 --- !u!1 &826779496
 GameObject:
   m_ObjectHideFlags: 0
@@ -25142,7 +25219,7 @@ GameObject:
   - component: {fileID: 1371899186}
   - component: {fileID: 1371899185}
   m_Layer: 0
-  m_Name: Elde
+  m_Name: Elder
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -25163,11 +25240,14 @@ MonoBehaviour:
   lines:
   - speaker: "\uAD11\uBD80"
     text: "\uD558\uC774"
+    portrait: {fileID: -3767911791555838559, guid: 885ee7db8b2502242bc28ebb93e3e03c, type: 3}
   - speaker: "\uAD11\uBD80"
     text: "\uB3D9\uCABD \uC232\uC744 \uAC00\uACE0 \uC2F6\uC740\uB370 \uC5F4\uC1E0\uB97C
       \uC783\uC5C8\uB2E4\uB124"
+    portrait: {fileID: -3767911791555838559, guid: 885ee7db8b2502242bc28ebb93e3e03c, type: 3}
   - speaker: "\uAD11\uBD80"
     text: "\uD639\uC2DC \uC5F4\uC1E0\uB97C \uCC3E\uC544 \uC904\uC218 \uC788\uACA0\uB098?"
+    portrait: {fileID: -3767911791555838559, guid: 885ee7db8b2502242bc28ebb93e3e03c, type: 3}
   choice1: "\uB124,\uCC3E\uC544 \uBCFC\uAC8C\uC694."
   choice2: "\uC9C0\uAE08\uC740 \uBC14\uBE60\uC694."
   onChoice1:
@@ -25565,11 +25645,14 @@ MonoBehaviour:
   lines:
   - speaker: "\uD45C\uC9C0\uD310"
     text: "\uB9C8\uC744 A"
+    portrait: {fileID: 0}
   - speaker: "\uC18C\uB140\uC758 \uC601\uD63C"
     text: "\uC800\uD76C \uB610 \uB9CC\uB0AC\uB124\uC694"
+    portrait: {fileID: 0}
   - speaker: "\uC18C\uB140\uC758 \uC601\uD63C"
     text: "\uB2F9\uC2E0\uC774 \uCC3E\uACE0 \uC788\uB294 \uB2F5\uC740 \uB3D9\uCABD
       \uC232\uC5D0 \uC788\uC5B4\uC694\n"
+    portrait: {fileID: 0}
   choice1: 
   choice2: 
   onChoice1:
@@ -25706,6 +25789,7 @@ MonoBehaviour:
   isOpen: 0
   nearTalk: {fileID: 0}
   nearDoor: {fileID: 0}
+  portraitImage: {fileID: 794036988}
 --- !u!1 &1410515842
 GameObject:
   m_ObjectHideFlags: 0
@@ -26355,6 +26439,7 @@ MonoBehaviour:
   lines:
   - speaker: "\uAD11\uBD80"
     text: "\uACE0\uB9D9\uB124. \uC232\uC740 \uB3D9\uCABD \uAE38 \uB05D\uC774\uB77C\uB124."
+    portrait: {fileID: -3767911791555838559, guid: 885ee7db8b2502242bc28ebb93e3e03c, type: 3}
   choice1: 
   choice2: 
   onChoice1:
@@ -26643,6 +26728,7 @@ MonoBehaviour:
   lines:
   - speaker: 
     text: "\uC7A0\uACA8 \uC788\uB2E4.\uC5F4\uC1E0\uAC00 \uD544\uC694\uD558\uB2E4"
+    portrait: {fileID: 0}
   choice1: 
   choice2: 
   onChoice1:
@@ -26703,12 +26789,15 @@ MonoBehaviour:
   lines:
   - speaker: ???
     text: "\uAC70\uAE30 \uB204\uAD6C \uC788\uB098?!"
+    portrait: {fileID: 0}
   - speaker: ???
     text: '...
 
 '
+    portrait: {fileID: 0}
   - speaker: ???
     text: "\uB098 \uC880 \uC5EC\uAC00\uC5D0\uC11C \uAEBC\uB0B4\uC904\uC218 \uC788\uB098?"
+    portrait: {fileID: 0}
   choice1: 
   choice2: 
   onChoice1:
